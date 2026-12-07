@@ -1,4 +1,5 @@
 import React from 'react';
+import { contactInfo } from '../../data/contact';
 
 export const Footer: React.FC = () => {
   return (
@@ -38,9 +39,9 @@ export const Footer: React.FC = () => {
           <div>
             <h4 className="font-serif text-base font-semibold text-white mb-5">Contato</h4>
             <ul className="space-y-3 text-sm text-[#A09890]">
-              <li>Rua das Flores, 123 — SP</li>
-              <li>(11) 3456-7890</li>
-              <li>Seg-Sex: 9h às 18h</li>
+              <li>{contactInfo.address}</li>
+              <li>{contactInfo.phone}</li>
+              <li>{contactInfo.hours}</li>
             </ul>
           </div>
         </div>

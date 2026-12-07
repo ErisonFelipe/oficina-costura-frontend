@@ -7,6 +7,7 @@ import { About } from './sections/About';
 import { Gallery } from './sections/Gallery';
 import { Highlight } from './sections/Highlight';
 import { Contact } from './sections/Contact';
+import { WhatsAppFloat } from './components/ui/WhatsAppFloat';
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }

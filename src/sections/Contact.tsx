@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { FiCheckCircle, FiAlertCircle, FiLoader } from 'react-icons/fi';
 import { SectionLabel } from '../components/ui/SectionLabel';
 import { Reveal } from '../components/ui/Reveal';
-import { contactInfo } from '../data/contact';
+import { contactInfo, whatsappLink } from '../data/contact';
 import { api, type QuotePayload } from '../lib/api';
 
 type SubmitStatus = 'idle' | 'loading' | 'success' | 'error';
@@ -103,7 +103,7 @@ export const Contact: React.FC = () => {
             </div>
 
             <a
-              href="https://wa.me/5511987654321"
+              href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 bg-[#25D366] text-white px-6 py-3.5 rounded-full font-semibold text-sm transition-all duration-300 hover:bg-[#1eb958] hover:transform hover:-translate-y-0.5"
